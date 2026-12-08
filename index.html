@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이우진 | 백엔드 개발자 포트폴리오</title>
+  <meta name="description" content="동작하는 것과 안전한 것을 구분하는 백엔드 개발자 이우진의 포트폴리오">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" id="brand">이우진</a>
+      <nav aria-label="주 메뉴">
+        <ul>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#skills">기술 스택</a></li>
+          <li><a href="#career">경력 · 교육 · 활동</a></li>
+          <li><a href="#contact">연락처</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow" id="hero-role"></p>
+      <h1 id="hero-title"></h1>
+      <div id="hero-intro"></div>
+    </section>
+
+    <section class="wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">주요 프로젝트</h2>
+      <p class="lead">문제 → 해결 → 성과 순서로 요약했습니다. 카드를 누르면 상세 내용을 볼 수 있습니다.</p>
+      <div class="cards" id="project-cards"></div>
+    </section>
+
+    <section class="wrap" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">기술 스택</h2>
+      <p class="lead">숙련도 점수 대신, 각 기술로 실제 무엇을 해봤는지 적었습니다.</p>
+      <div id="skill-groups"></div>
+    </section>
+
+    <section class="wrap" id="career" aria-labelledby="career-title">
+      <h2 id="career-title">경력 · 교육 · 활동</h2>
+      <div class="timeline-grid" id="timeline"></div>
+    </section>
+
+    <section class="wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">연락처</h2>
+      <ul class="contact-list" id="contact-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><small id="footer-text"></small></div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <article>
+      <header class="dialog-head">
+        <div>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-sub"></p>
+        </div>
+        <button type="button" class="close" id="dialog-close" aria-label="닫기">닫기</button>
+      </header>
+      <div id="dialog-body"></div>
+    </article>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
