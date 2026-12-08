@@ -25,7 +25,8 @@ const PORTFOLIO = {
       stack: ["Java 17", "Spring Boot", "MyBatis", "Python", "FastAPI", "Oracle", "React", "SSE", "WebSocket(STOMP)", "Git/GitHub", "Jira"],
       links: [
         { label: "GitHub 팀 저장소", url: "https://github.com/KH-Team2/two-trillion" },
-        { label: "GitHub 개인 저장소 (발표 후 개선 반영)", url: "https://github.com/yoell1/two-trillion" }
+        { label: "GitHub 개인 저장소 (발표 후 개선 반영)", url: "https://github.com/yoell1/two-trillion" },
+        { label: "화면 캡처 · 상세 정리 (노션)", url: "https://www.notion.so/43099fb7397c81e39759f731648af43a" }
       ],
       features: [
         ["DB 설계 · 세법 기준값 DB화", "ERD v4.6(테이블 22개). 세법이 바뀌면 행만 고치면 되고, 변경 이력은 트리거로 자동 기록"],
@@ -85,7 +86,10 @@ const PORTFOLIO = {
       result:
         "테스트케이스 71건 전수 수행(Pass 71), 권한 우회 5건 차단 확인, 통합 후 타 파트 결함 3건 발견·공유",
       stack: ["Java 17", "Spring Boot", "Spring MVC", "MyBatis", "Oracle", "JSP/JSTL", "Spring Security", "Maven", "Git/GitHub"],
-      links: [{ label: "GitHub 저장소", url: "https://github.com/yoell1/surit-repair-platform" }],
+      links: [
+        { label: "GitHub 저장소", url: "https://github.com/yoell1/surit-repair-platform" },
+        { label: "아키텍처 · 문제 해결 상세 (노션)", url: "https://www.notion.so/3d499fb7397c813da5d6d06e6638b603" }
+      ],
       features: [
         ["F-14 기사 인증 신청", "자격증·사진 업로드와 4개 테이블 저장을 한 트랜잭션으로 처리. 파일은 롤백되지 않으므로 보상 삭제와 삭제 시점 지연을 따로 설계"],
         ["F-15 내 주변 접수 조회", "기사의 분야·지역에 맞는 접수만 노출. 노출 조건을 공용 SQL 조각으로 분리해 여러 기능이 공유"],
