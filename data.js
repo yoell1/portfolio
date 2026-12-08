@@ -235,12 +235,12 @@ const PORTFOLIO = {
       { period: "2010.01 ~ 2012.06", title: "프리랜서 트레이너", note: "회원 운동 지도(PT) · 재학 중 병행" }
     ],
     certificates: [
-      { period: "2017.06", title: "초경량비행장치 조종자 증명 (무인멀티콥터)", note: "한국교통안전공단" },
+      { period: "2017", title: "초경량비행장치 조종자 증명 (무인멀티콥터)", note: "한국교통안전공단" },
       { period: "2013", title: "1종 보통 운전면허", note: "서울특별시경찰청" },
-      { period: "2012.12", title: "컴퓨터응용가공산업기사", note: "한국산업인력공단" }
+      { period: "2012", title: "컴퓨터응용가공산업기사", note: "한국산업인력공단" }
     ],
     activities: [
-      { period: "2026.11 ~", title: "노션 「오류·문제 해결 기록」", note: "프로젝트와 학습 중 겪은 오류를 증상 · 원인 · 해결로 정리", url: "https://www.notion.so/1b25a76b2c8a4cd091a377d5bdcbbcd1" },
+      { period: "2026 ~", title: "노션 「오류·문제 해결 기록」", note: "프로젝트와 학습 중 겪은 오류를 증상 · 원인 · 해결로 정리", url: "https://www.notion.so/1b25a76b2c8a4cd091a377d5bdcbbcd1" },
       { period: "상시", title: "GitHub에 학습 코드와 프로젝트 기록", note: "github.com/yoell1", url: "https://github.com/yoell1" }
     ]
   },
