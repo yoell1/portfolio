@@ -88,7 +88,8 @@ const PORTFOLIO = {
       stack: ["Java 17", "Spring Boot", "Spring MVC", "MyBatis", "Oracle", "JSP/JSTL", "Spring Security", "Maven", "Git/GitHub"],
       links: [
         { label: "GitHub 저장소", url: "https://github.com/yoell1/surit-repair-platform" },
-        { label: "아키텍처 · 문제 해결 상세 (노션)", url: "https://www.notion.so/3d499fb7397c813da5d6d06e6638b603" }
+        { label: "아키텍처 · 문제 해결 상세 (노션)", url: "https://www.notion.so/3d499fb7397c813da5d6d06e6638b603" },
+        { label: "화면 캡처 · 테스트 기록 (노션)", url: "https://www.notion.so/3ca99fb7397c80ed9248d77b3de4e932" }
       ],
       features: [
         ["F-14 기사 인증 신청", "자격증·사진 업로드와 4개 테이블 저장을 한 트랜잭션으로 처리. 파일은 롤백되지 않으므로 보상 삭제와 삭제 시점 지연을 따로 설계"],
