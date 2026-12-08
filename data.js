@@ -26,7 +26,9 @@ const PORTFOLIO = {
       links: [
         { label: "GitHub 팀 저장소", url: "https://github.com/KH-Team2/two-trillion" },
         { label: "GitHub 개인 저장소 (발표 후 개선 반영)", url: "https://github.com/yoell1/two-trillion" },
-        { label: "화면 캡처 · 상세 정리 (노션)", url: "https://www.notion.so/43099fb7397c81e39759f731648af43a" }
+        { label: "화면 캡처 · 상세 정리 (노션)", url: "https://www.notion.so/43099fb7397c81e39759f731648af43a" },
+        { label: "ERD 설계 v4.6 (노션)", url: "https://www.notion.so/3fe99fb7397c818f8aeeffad299ad051" },
+        { label: "세법 기준값 DB 구조 (노션)", url: "https://www.notion.so/41d99fb7397c81939593ddb33b7d3026" }
       ],
       features: [
         ["DB 설계 · 세법 기준값 DB화", "ERD v4.6(테이블 22개). 세법이 바뀌면 행만 고치면 되고, 변경 이력은 트리거로 자동 기록"],
