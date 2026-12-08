@@ -166,7 +166,13 @@
       sec[1].forEach(function (it) {
         var li = el("li");
         li.appendChild(el("span", "when", it.period));
-        li.appendChild(el("span", "what", it.title));
+        if (it.url) {
+          var a = el("a", "what", it.title);
+          a.href = it.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+          li.appendChild(a);
+        } else {
+          li.appendChild(el("span", "what", it.title));
+        }
         if (it.note) li.appendChild(el("span", "note", it.note));
         ul.appendChild(li);
       });
