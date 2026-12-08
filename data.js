@@ -146,7 +146,10 @@ const PORTFOLIO = {
       result:
         "지정 범위 밖에서 13건을 추가 발견해 12건 수정, SpotBugs 우선순위 1 경고 5건 → 0건, 자가 점검 테스트 21/21 통과",
       stack: ["Java", "Spring", "SpotBugs"],
-      links: [{ label: "GitHub 저장소", url: "https://github.com/yoell1/secure-coding-assignment" }],
+      links: [
+        { label: "GitHub 저장소", url: "https://github.com/yoell1/secure-coding-assignment" },
+        { label: "남은 취약점 해결 방법 (노션)", url: "https://www.notion.so/40e99fb7397c812ba12ac5e709f1c522" }
+      ],
       features: [
         ["SQL 삽입 · 접근 통제(IDOR)", "값은 #{} 바인딩으로 넣고, 대출 조회 · 상환 · 목록은 로그인 ID를 SQL 조건에 넣어 본인 데이터만 처리. 남의 데이터는 404"],
         ["금액 계산 · 동시성", "이자는 BigDecimal + HALF_UP으로 계산하고 범위 검사, 0 이하 상환 거부, 조회와 갱신을 조건부 UPDATE 한 문장으로 합쳐 동시 상환 차단"],
@@ -185,7 +188,7 @@ const PORTFOLIO = {
         }
       ],
       tradeoffs: [
-        "세션 고정 문제 1건은 과제에서 수정 금지로 지정된 파일이라 고치지 않고, 원인과 해결 방법만 보고서에 기록"
+        "세션 고정 문제 1건은 과제에서 수정 금지로 지정된 파일이라 고치지 않고, 원인과 해결 방법을 따로 정리 (아래 링크의 노션 「남은 취약점 해결 방법」)"
       ]
     }
   ],
