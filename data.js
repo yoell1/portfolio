@@ -149,29 +149,31 @@ const PORTFOLIO = {
     }
   ],
 
-  // 숙련도 점수 대신, 각 기술로 실제 무엇을 해봤는지 적습니다.
+  // 각 기술로 실제 무엇을 해봤는지 적습니다.
   skills: [
     {
       group: "Backend",
       items: [
-        ["Java · Spring Boot", "Spring MVC 계층 구조, 생성자 주입, @Transactional의 롤백 규칙 이해. @ControllerAdvice 전역 예외 처리에서 멀티파트 파싱이 핸들러 결정보다 먼저 일어난다는 점을 파악해 적용"],
-        ["MyBatis", "동적 SQL과 SQL 조각(sql/include)으로 공통 조회 조건을 분리해 여러 기능이 공유. #{} 바인딩 일관 적용, 카멜케이스 자동 매핑 실패 사례를 직접 진단"],
-        ["Python · FastAPI", "세액 계산 서버를 분리해 계산만 담당하게 구현, pytest 자동 테스트 132개"],
-        ["SSE · WebSocket(STOMP)", "알림은 DB에 먼저 저장한 뒤 전송, 재연결 시 놓친 알림만 수신. 채팅은 방 주인과 관리자만 구독"]
+        ["Java · Spring Boot", "Spring MVC 계층 구조(컨트롤러 · 서비스 · 매퍼)와 생성자 주입으로 REST API 구현. @Transactional 롤백 규칙(체크 예외는 기본 롤백되지 않음, 같은 클래스 안 호출에는 적용되지 않음)을 이해하고 적용. @ControllerAdvice로 전역 예외 처리"],
+        ["MyBatis", "동적 SQL과 SQL 조각(sql/include)으로 공통 조회 조건을 분리해 재사용. #{} 바인딩으로 SQL 인젝션 방지, 카멜케이스 자동 매핑 설정과 매핑 실패 원인 진단"],
+        ["Python · FastAPI", "모듈 · 패키지로 기능별 코드를 나눠 관리. 다른 서버와 HTTP로 통신해 데이터를 처리하는 API 서빙, 서버 간 토큰 인증과 입력값 재검증. pytest 자동 테스트 작성"],
+        ["SSE", "SSE 방식으로 서버 → 화면 실시간 알림 구현. 재연결 시 Last-Event-ID로 놓친 알림만 다시 받고, 사용자당 연결 수를 제한해 서버 자원 보호"],
+        ["WebSocket (STOMP)", "WebSocket + STOMP로 1:1 채팅 구현. 연결(CONNECT) 시 토큰 인증, 구독 권한 검사, 메시지 보내기 주소를 컨트롤러로 제한"]
       ]
     },
     {
       group: "Database",
       items: [
-        ["Oracle · SQL", "조인·서브쿼리로 조회 설계, N+1 회피. INSERT ... SELECT ... WHERE NOT EXISTS로 검사와 삽입을 한 문장에 묶고, 팬텀 리드가 남는 한계까지 문서화"],
-        ["DB 설계 · 관리", "ERD v4.6(테이블 22개), 변경 이력 트리거, 용도별 DB 계정 분리(계산 서버는 기준값 읽기 전용)"],
+        ["Oracle · SQL", "조인 · 서브쿼리로 조회 설계, N+1 회피. INSERT ... SELECT ... WHERE NOT EXISTS로 검사와 삽입을 한 문장에 묶고, 팬텀 리드가 남는 한계까지 문서화"],
+        ["DB 설계 · 관리", "ERD 설계와 버전 관리. PK · FK · CHECK · UNIQUE 제약으로 데이터 규칙을 DB에서 보장, 트리거로 변경 이력 자동 기록, 용도별 계정 분리와 최소 권한 부여"],
         ["Secure Coding", "IDOR, XSS, SQL 인젝션, 오픈 리다이렉트 등에 대한 방어 설계와 실제 우회 시도로 검증"]
       ]
     },
     {
       group: "Frontend · Tools",
       items: [
-        ["React · JSP/JSTL · HTML/CSS", "대시보드·시뮬레이션·알림 화면을 서버 API와 연동. JSP 출력 이스케이프와 제출 전 클라이언트 검증"],
+        ["React (CSR)", "클라이언트에서 화면을 그리는 CSR 방식. 컴포넌트와 상태로 화면을 구성하고 fetch로 REST API 연동, 스트림 응답(SSE)을 fetch로 직접 읽어 Bearer 토큰 인증"],
+        ["JSP · JSTL (SSR)", "서버에서 화면을 만들어 보내는 SSR 방식. JSTL 출력 이스케이프로 XSS 방지, 제출 전 클라이언트 검증"],
         ["Git · GitHub · Jira", "기능별 브랜치와 PR 기반 병합, 병합 전 회귀 검토, Jira 카드 단위 작업 분리"]
       ]
     }
