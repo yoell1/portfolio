@@ -132,7 +132,7 @@ const PORTFOLIO = {
       id: "secure-coding",
       title: "시큐어 코딩 과제",
       subtitle: "취약한 금융 웹 애플리케이션 점검 및 수정",
-      period: "아카데미 과제",
+      period: "2026.11 · 아카데미 과제",
       team: "개인",
       role: "소스 전체 점검과 수정",
       problem:
