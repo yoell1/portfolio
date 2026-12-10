@@ -229,8 +229,7 @@ const PORTFOLIO = {
 
   timeline: {
     education: [
-      { period: "2026.06 ~ 2026.12 (수료 예정)", title: "KH 정보교육원 Python & Elasticsearch 기반 금융솔루션 개발자 아카데미", note: "웹 표준과 프레임워크, RESTful API 설계, 관계형 DB 모델링, 데이터 파이프라인, 머신러닝 모델링, 시큐어 코딩" },
-      { period: "2007.03 ~ 2013.02", title: "한국폴리텍Ⅰ대학 서울정수캠퍼스" }
+      { period: "2026.06 ~ 2026.12 (수료 예정)", title: "KH 정보교육원 Python & Elasticsearch 기반 금융솔루션 개발자 아카데미", note: "웹 표준과 프레임워크, RESTful API 설계, 관계형 DB 모델링, 데이터 파이프라인, 머신러닝 모델링, 시큐어 코딩" }
     ],
     experience: [
       { period: "2017 ~ 2023", title: "드론방제 개인사업", note: "지역 농협 대상 방제 작업" },
